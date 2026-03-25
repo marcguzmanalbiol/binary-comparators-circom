@@ -1,0 +1,10 @@
+node_modules/
+*.r1cs
+
+build/*
+!build/build.sh
+!build/clean.sh
+!build/input.json
+
+benchmark/*
+!benchmark/benchmark.sh
